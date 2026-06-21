@@ -1,0 +1,2 @@
+# Gamedudukey
+Game Guardian script
